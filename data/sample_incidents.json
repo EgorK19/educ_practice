@@ -1,0 +1,82 @@
+{
+  "incidents": [
+    {
+      "ticket_id": 101,
+      "node_code": "MAG-03",
+      "district": "Центральный",
+      "incident_category": "pipe_burst",
+      "nominal_pressure_bar": 4.5,
+      "current_pressure_bar": 2.1,
+      "flow_drop_pct": 48.5,
+      "social_objects_cnt": 6,
+      "affected_consumers": 4200,
+      "age_minutes": 14
+    },
+    {
+      "ticket_id": 102,
+      "node_code": "VNS-01",
+      "district": "Северный",
+      "incident_category": "pump_failure",
+      "nominal_pressure_bar": 4.2,
+      "current_pressure_bar": 2.65,
+      "flow_drop_pct": 31.0,
+      "social_objects_cnt": 4,
+      "affected_consumers": 2600,
+      "age_minutes": 20
+    },
+    {
+      "ticket_id": 103,
+      "node_code": "MAG-05",
+      "district": "Восточный",
+      "incident_category": "minor_leak",
+      "nominal_pressure_bar": 3.6,
+      "current_pressure_bar": 3.25,
+      "flow_drop_pct": 9.5,
+      "social_objects_cnt": 0,
+      "affected_consumers": 320,
+      "age_minutes": 8
+    },
+    {
+      "ticket_id": 104,
+      "node_code": "SVP-04",
+      "district": "Южный",
+      "incident_category": "quality_alert",
+      "nominal_pressure_bar": 4.0,
+      "current_pressure_bar": 3.85,
+      "flow_drop_pct": 4.0,
+      "social_objects_cnt": 2,
+      "affected_consumers": 1800,
+      "age_minutes": 12
+    }
+  ],
+  "crews": [
+    {
+      "crew_code": "AVR-1",
+      "specialization": "network_avr",
+      "base_district": "Центральный",
+      "available": true,
+      "eta_minutes": 15
+    },
+    {
+      "crew_code": "AVR-2",
+      "specialization": "network_avr",
+      "base_district": "Северный",
+      "available": true,
+      "eta_minutes": 18
+    },
+    {
+      "crew_code": "NEP-1",
+      "specialization": "pump_power",
+      "base_district": "Северный",
+      "available": true,
+      "eta_minutes": 20
+    },
+    {
+      "crew_code": "LAB-1",
+      "specialization": "quality_lab",
+      "base_district": "Южный",
+      "available": true,
+      "eta_minutes": 22
+    }
+  ]
+}
