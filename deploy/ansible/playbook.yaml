@@ -1,0 +1,26 @@
+---
+- name: Подготовка узла СППР водоснабжения и агента мониторинга
+  hosts: dss_servers
+  gather_facts: true
+  vars:
+    app_dir: /tmp/water_dss_deploy
+  tasks:
+    - name: Создание директории конфигурации и журналов СППР
+      ansible.builtin.file:
+        path: "{{ app_dir }}/conf"
+        state: directory
+        mode: "0755"
+
+    - name: Формирование файла параметров окружения сервиса
+      ansible.builtin.copy:
+        dest: "{{ app_dir }}/conf/water-dss.env"
+        content: |
+          INSTANCE_ID={{ inventory_hostname }}
+          API_PORT={{ api_port }}
+          LOG_LEVEL=INFO
+        mode: "0644"
+
+    - name: Проверка готовности конфигурации узла
+      ansible.builtin.stat:
+        path: "{{ app_dir }}/conf/water-dss.env"
+      register: env_stat
